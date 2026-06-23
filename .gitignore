@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Debug logs
+Vite
+.svelte-kit
+.next
+.nuxt
+
+# Regional setting files
+.eslintcache
+
+# Optional npm cache directory
+.npm
+
+# Output de build do Vite (código compilado final)
+dist/
+dist-ssr/
+*.local
+
+# 🚨 SEGURANÇA MÁXIMA: VARIÁVEIS DE AMBIENTE 🚨
+# Isso bloqueia qualquer arquivo que guarde suas senhas do Supabase
+.env
+.env.local
+.env.production
+.env.development
+.env.prod
+.env.dev
+.env.test
+.env.test.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
